@@ -1,0 +1,11 @@
+Table 10. Hypothesis tests [BE]
++-----------------------+-------------+-----------+--------------------------------+
+| test                  | statistic   | p_value   | conclusion                     |
++=======================+=============+===========+================================+
+| Welch t-test          | -67.94      | <0.01     | Reject H0 at alpha=0.05        |
++-----------------------+-------------+-----------+--------------------------------+
+| One-way ANOVA F-test  | 2585.80     | <0.01     | Reject H0 at alpha=0.05        |
++-----------------------+-------------+-----------+--------------------------------+
+| Variance-ratio F-test | 1.09        | 0.20      | Do not reject H0 at alpha=0.05 |
++-----------------------+-------------+-----------+--------------------------------+
+Observation: Mean-energy equality is rejected, whereas the variance-ratio test does not reject equal variances. P-values displayed as <0.01 include floating-point underflow; they are not exact zero probabilities.

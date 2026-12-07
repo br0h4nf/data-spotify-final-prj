@@ -1,0 +1,11 @@
+{
+  "development_rows": 90863,
+  "training_rows": 20261,
+  "training_tracks": 16000,
+  "test_rows": 22687,
+  "test_tracks": 17949,
+  "shared_track_ids": 0,
+  "shared_artists": 5428,
+  "folds": 3,
+  "note": "Group-random 80/20 split; reproducible 16,000-track development subset for all supervised comparisons. No tuning on test."
+}

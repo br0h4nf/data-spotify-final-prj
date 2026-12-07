@@ -1,0 +1,11 @@
+Table 7. Selected Pearson correlations [BE]
++--------------+----------+------------+----------------+
+| feature      | energy   | loudness   | acousticness   |
++==============+==========+============+================+
+| energy       | 1.00     | 0.76       | -0.73          |
++--------------+----------+------------+----------------+
+| loudness     | 0.76     | 1.00       | -0.59          |
++--------------+----------+------------+----------------+
+| acousticness | -0.73    | -0.59      | 1.00           |
++--------------+----------+------------+----------------+
+Observation: Energy and loudness have Pearson correlation 0.76; correlation measures association, not causality.

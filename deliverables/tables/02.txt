@@ -1,0 +1,21 @@
+Table 2. Cleaning audit [BE]
++---------------------------------+---------+
+| measure                         | value   |
++=================================+=========+
+| Raw rows                        | 114000  |
++---------------------------------+---------+
+| Exact duplicates removed        | 450     |
++---------------------------------+---------+
+| Missing identity/target removed | 0       |
++---------------------------------+---------+
+| Cleaned rows                    | 113550  |
++---------------------------------+---------+
+| Unique track IDs                | 89741   |
++---------------------------------+---------+
+| Multiple-genre track IDs        | 16299   |
++---------------------------------+---------+
+| Zero tempo                      | 157     |
++---------------------------------+---------+
+| Zero duration                   | 1       |
++---------------------------------+---------+
+Observation: The dataset still exceeds 50,000 observations. Cross-genre duplicate IDs are preserved as labeled records and grouped during splitting.

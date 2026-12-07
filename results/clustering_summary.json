@@ -1,0 +1,21 @@
+{
+  "chosen": {
+    "K-means": {
+      "k": 2,
+      "selection": "maximum sampled silhouette",
+      "ari_first_label": 0.004475746856230832,
+      "nmi_first_label": 0.07836302780459188
+    },
+    "GMM (EM)": {
+      "k": 10,
+      "selection": "minimum training BIC",
+      "ari_first_label": 0.023631999433492295,
+      "nmi_first_label": 0.17932053496870085
+    }
+  },
+  "unique_tracks": 89741,
+  "fit_sample": 20000,
+  "silhouette_sample": 1500,
+  "plot_sample": 4000,
+  "note": "GMM uses diagonal covariance and EM; model selection is exploratory. ARI/NMI use a seeded first label only and are limited by multilabel ambiguity."
+}

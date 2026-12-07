@@ -1,0 +1,152 @@
+[
+  {
+    "file": "01_distribution_story.png",
+    "title": "Four views of contrasting genres",
+    "observation": "Classical mean energy is 0.20; techno is 0.75. Differences depend on the feature, and distributions overlap.",
+    "owner": "FE"
+  },
+  {
+    "file": "02_histogram.png",
+    "title": "Tempo histogram and KDE",
+    "observation": "Mean tempo is 122.18 BPM; median is 122.02 BPM. Multiple peaks are inconsistent with a single simple normal model.",
+    "owner": "FE"
+  },
+  {
+    "file": "03_count.png",
+    "title": "Sorted genre count plot",
+    "observation": "The largest genre has 1,000 records. Near-equal genre sizes reflect dataset construction, not real-world listening shares.",
+    "owner": "FE"
+  },
+  {
+    "file": "04_grouped_stacked.png",
+    "title": "Grouped and stacked categorical bars",
+    "observation": "Explicit-content prevalence varies across these genres; counts describe supplied records rather than exposure or listener preferences.",
+    "owner": "FE"
+  },
+  {
+    "file": "05_pie.png",
+    "title": "Explicit-content pie chart",
+    "observation": "Explicit records comprise 8.56% of the cleaned rows.",
+    "owner": "FE"
+  },
+  {
+    "file": "06_pair.png",
+    "title": "Audio-feature pair plot",
+    "observation": "Energy and acousticness tend to move in opposite directions. Genre clouds overlap, limiting separation with any single pair.",
+    "owner": "FE"
+  },
+  {
+    "file": "07_correlation.png",
+    "title": "Correlation heatmap",
+    "observation": "Energy\u2013loudness correlation is 0.76. Related predictors motivate the VIF and regularization checks.",
+    "owner": "FE"
+  },
+  {
+    "file": "08_qq.png",
+    "title": "Normality Q\u2013Q plots",
+    "observation": "Tail departures and curvature show that approximate normality is feature-dependent; formal tests are sensitive at this sample size.",
+    "owner": "FE"
+  },
+  {
+    "file": "09_box_violin.png",
+    "title": "Box and violin comparisons",
+    "observation": "The violin plot reveals distribution shape beyond the median and quartiles. Classical tracks generally have lower energy than techno.",
+    "owner": "FE"
+  },
+  {
+    "file": "10_area.png",
+    "title": "Popularity composition area plot",
+    "observation": "This area chart orders popularity bins, not dates. No temporal trend is implied by the connected bands.",
+    "owner": "FE"
+  },
+  {
+    "file": "11_joint_scatter.png",
+    "title": "Joint scatter plot",
+    "observation": "High-energy tracks span a wide valence range, so energetic music is not uniformly positive in mood.",
+    "owner": "FE"
+  },
+  {
+    "file": "12_joint_kde.png",
+    "title": "Joint KDE and contour plot",
+    "observation": "Density contours emphasize the crowded center and reduce the visual influence of isolated points.",
+    "owner": "FE"
+  },
+  {
+    "file": "13_3d.png",
+    "title": "Three-dimensional audio scatter",
+    "observation": "The three-dimensional view shows continuous variation and overlap rather than sharply isolated genre islands.",
+    "owner": "FE"
+  },
+  {
+    "file": "14_contour.png",
+    "title": "Audio density contour",
+    "observation": "Higher acousticness is concentrated toward lower energy, with substantial spread around the relationship.",
+    "owner": "FE"
+  },
+  {
+    "file": "15_pca.png",
+    "title": "PCA scree and cumulative variance",
+    "observation": "The first two PCs explain 44.12% of standardized audio variance; the scatter is an incomplete projection.",
+    "owner": "FE"
+  },
+  {
+    "file": "16_cluster_selection.png",
+    "title": "K-means and GMM selection",
+    "observation": "K-means is selected by sampled silhouette, checked against the elbow; GMM uses minimum BIC. The criteria answer different questions.",
+    "owner": "FE"
+  },
+  {
+    "file": "17_clusters.png",
+    "title": "Cluster scatter projections",
+    "observation": "Clusters organize continuous audio profiles. Their overlap in two PCs does not alone determine separation in the full feature space.",
+    "owner": "FE"
+  },
+  {
+    "file": "18_classifiers.png",
+    "title": "Classifier comparison",
+    "observation": "KNN has the highest held-out macro F1 among these fixed candidates (0.14); this is a descriptive comparison, not test-set tuning.",
+    "owner": "FE"
+  },
+  {
+    "file": "19_roc.png",
+    "title": "Multiclass ROC curves",
+    "observation": "Micro ROC pools all one-vs-rest decisions. With 114 classes, many negatives can make ROC look stronger than exact-label accuracy; both metrics are reported.",
+    "owner": "FE"
+  },
+  {
+    "file": "20_confusion.png",
+    "title": "Selected-genre confusion matrix",
+    "observation": "This readable subset omits predictions to other genres; complete 114 \u00d7 114 matrices are exported and accessible in the dashboard.",
+    "owner": "FE"
+  },
+  {
+    "file": "21_regression.png",
+    "title": "Regression fit and residuals",
+    "observation": "Ridge held-out R\u00b2 is 0.02. Audio descriptors alone leave much of popularity unexplained.",
+    "owner": "FE"
+  },
+  {
+    "file": "22_vif.png",
+    "title": "Variance inflation factors",
+    "observation": "The largest VIF is 4.36 for energy. VIF is computed on continuous predictors, avoiding the full-dummy intercept trap.",
+    "owner": "FE"
+  },
+  {
+    "file": "23_outliers.png",
+    "title": "Outlier box plots",
+    "observation": "Duration, tempo, and loudness have different scales. IQR flags trigger sensitivity analysis; plausible extremes remain in the descriptive data.",
+    "owner": "FE"
+  },
+  {
+    "file": "24_cv.png",
+    "title": "Cross-validation line plot",
+    "observation": "Every CV fold keeps each track ID together. Artist overlap remains possible, so scores do not measure performance on completely unseen artists.",
+    "owner": "FE"
+  },
+  {
+    "file": "25_lda.png",
+    "title": "Held-out PCA and LDA projections",
+    "observation": "LDA uses training genre labels whereas PCA uses variance alone. These plots show held-out tracks, with only four genres displayed for readability.",
+    "owner": "FE"
+  }
+]

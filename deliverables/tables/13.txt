@@ -1,0 +1,13 @@
+Table 13. Regression evaluation [BE]
++-------------+--------+-------+------+-----------+
+| model       | rmse   | mae   | r2   | cv_rmse   |
++=============+========+=======+======+===========+
+| OLS         | 22.13  | 18.45 | 0.02 | 21.92     |
++-------------+--------+-------+------+-----------+
+| Ridge L2    | 22.13  | 18.44 | 0.02 | 21.92     |
++-------------+--------+-------+------+-----------+
+| Lasso L1    | 22.14  | 18.50 | 0.02 | 21.92     |
++-------------+--------+-------+------+-----------+
+| Elastic net | 22.14  | 18.50 | 0.02 | 21.92     |
++-------------+--------+-------+------+-----------+
+Observation: RMSE is approximately 22 popularity points, and R² is approximately 0.02. Audio-only models leave almost all popularity variation unexplained; marketing, timing, audience, and artist exposure are absent.

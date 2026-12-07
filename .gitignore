@@ -1,0 +1,6 @@
+.packages/
+.tools/
+.venv/
+__pycache__/
+*.log
+.gcloud/

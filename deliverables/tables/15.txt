@@ -1,0 +1,25 @@
+Table 15. Variance inflation factors [BE]
++------------------+-------+
+| feature          | vif   |
++==================+=======+
+| duration_min     | 1.07  |
++------------------+-------+
+| danceability     | 1.50  |
++------------------+-------+
+| energy           | 4.36  |
++------------------+-------+
+| loudness         | 3.31  |
++------------------+-------+
+| speechiness      | 1.13  |
++------------------+-------+
+| acousticness     | 2.45  |
++------------------+-------+
+| instrumentalness | 1.46  |
++------------------+-------+
+| liveness         | 1.15  |
++------------------+-------+
+| valence          | 1.58  |
++------------------+-------+
+| tempo            | 1.09  |
++------------------+-------+
+Observation: VIF fits each continuous predictor against the others on training data. Full dummy encoding plus an intercept is rank-deficient, so VIF here deliberately describes continuous audio predictors only.

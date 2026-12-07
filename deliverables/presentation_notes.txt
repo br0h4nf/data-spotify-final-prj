@@ -1,0 +1,46 @@
+Slide 1: Spotify Track Analytics [FE/BE]
+1 minute. Introduce assigned roles and the research question. State that this is an observational catalog study.
+
+Slide 2: Dataset and scope [BE]
+1 minute. Explain why records and songs are different units. Mention identifiers and text are excluded from model inputs.
+
+Slide 3: Cleaning and reproducibility [BE]
+1 minute. Explain why extreme but plausible tracks were retained. Missing text is not a prediction input.
+
+Slide 4: Validation and bias [BE]
+1.5 minutes. Explain the computational sample and held-out test. Artist-disjoint generalization remains untested.
+
+Slide 5: Exploratory comparisons [FE]
+1 minute. Contrast classical and techno. Do not claim all members of a genre share one musical profile.
+
+Slide 6: Statistics and hypothesis tests [BE]
+1.5 minutes. Explain independent unique-track groups and cross-membership exclusion. Bounded nonnormal energy weakens F-test assumptions.
+
+Slide 7: Normality and time applicability [BE]
+1 minute. Show how Q–Q shape complements p-values. CSV row order must not be used as a fake chronology.
+
+Slide 8: Popularity regression [BE]
+1 minute. Explain omitted exposure and artist factors. Regularization cannot manufacture missing information.
+
+Slide 9: PCA and outlier sensitivity [BE]
+1 minute. Distinguish exploratory full-data PCA from training-only transforms used for test evaluation.
+
+Slide 10: Genre classifiers [BE]
+1.5 minutes. Point out macro F1, accuracy, and probability ranking answer different questions. Results are fixed candidates, not optimized scores.
+
+Slide 11: ROC and errors [BE/FE]
+1 minute. Explain why many negatives across 114 classes can yield strong AUC despite modest exact classification.
+
+Slide 12: K-means and GMM/EM [BE]
+1.5 minutes. BIC minimum is at the search boundary, so do not claim ten is globally optimal. Explain diagonal covariance.
+
+Slide 13: Cluster interpretation [BE/FE]
+1 minute. Show overlap and explain the limitations of projecting ten features onto two PCs.
+
+Slide 14: Live dashboard demonstration [FE]
+3 minutes. Open the live URL. Demonstrate the popularity slider reducing record count, then reset. Show one analytical model selector and CSV download. Use local server fallback if network fails.
+
+Slide 15: Conclusions and limitations [BE/FE]
+1 minute. State the principal findings plainly. Mention the team roles, reproducibility scripts, and questions.
+
+Target duration: approximately 18–20 minutes, including the live demonstration. Rehearse and shorten as needed.

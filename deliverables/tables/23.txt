@@ -1,0 +1,9 @@
+Table 23. K-means feature profiles [BE]
++-----------+----------+----------------+--------------------+---------+----------------+
+| cluster   | energy   | acousticness   | instrumentalness   | tempo   | duration_min   |
++===========+==========+================+====================+=========+================+
+| 0         | 0.75     | 0.18           | 0.12               | 126.40  | 3.89           |
++-----------+----------+----------------+--------------------+---------+----------------+
+| 1         | 0.30     | 0.75           | 0.32               | 109.47  | 3.62           |
++-----------+----------+----------------+--------------------+---------+----------------+
+Observation: The profiles summarize broad audio differences. Cluster IDs are arbitrary and should not be interpreted as genre names.

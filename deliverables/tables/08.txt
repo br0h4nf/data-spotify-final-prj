@@ -1,0 +1,11 @@
+Table 8. Selected covariance matrix [BE]
++--------------+----------+------------+----------------+
+| feature      | energy   | loudness   | acousticness   |
++==============+==========+============+================+
+| energy       | 0.06     | 0.96       | -0.06          |
++--------------+----------+------------+----------------+
+| loudness     | 0.96     | 25.11      | -0.98          |
++--------------+----------+------------+----------------+
+| acousticness | -0.06    | -0.98      | 0.11           |
++--------------+----------+------------+----------------+
+Observation: Covariance depends on units; a large magnitude does not by itself mean stronger association. Full 12-feature matrices are exported.

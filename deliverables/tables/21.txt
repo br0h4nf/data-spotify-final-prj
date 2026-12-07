@@ -1,0 +1,15 @@
+Table 21. Grouped cross-validation [BE]
++-------------------+--------------------+------------------+
+| model             | cv_accuracy_mean   | cv_accuracy_sd   |
++===================+====================+==================+
+| Majority baseline | 0.01               | 0.00             |
++-------------------+--------------------+------------------+
+| KNN               | 0.14               | 0.01             |
++-------------------+--------------------+------------------+
+| Decision tree     | 0.14               | 0.00             |
++-------------------+--------------------+------------------+
+| Naive Bayes       | 0.07               | 0.00             |
++-------------------+--------------------+------------------+
+| LDA               | 0.14               | 0.01             |
++-------------------+--------------------+------------------+
+Observation: CV folds use only the sampled development groups and refit all preprocessing. Fold SD describes variability across these three folds; it is not a confidence interval.

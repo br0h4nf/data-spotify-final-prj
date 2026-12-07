@@ -1,0 +1,125 @@
+model,feature,coefficient
+OLS,num__duration_min,-0.17777464096758927
+OLS,num__danceability,1.0732971148305273
+OLS,num__energy,-0.607075788801535
+OLS,num__loudness,0.7102803963943367
+OLS,num__speechiness,-1.6958778343615772
+OLS,num__acousticness,0.09044511558405867
+OLS,num__instrumentalness,-2.2590473489780454
+OLS,num__liveness,0.3468654737139856
+OLS,num__valence,-2.248011873745675
+OLS,num__tempo,0.7552264769124196
+OLS,cat__explicit_False,-1.974707563665137
+OLS,cat__explicit_True,1.9747075636653257
+OLS,cat__key_0,-0.6696693150593928
+OLS,cat__key_1,-0.7166507143049561
+OLS,cat__key_10,-0.31190132750201954
+OLS,cat__key_11,1.8372813636014045
+OLS,cat__key_2,0.995684714057045
+OLS,cat__key_3,0.506058882712052
+OLS,cat__key_4,0.5092469727020875
+OLS,cat__key_5,-0.7666019228250757
+OLS,cat__key_6,-0.4076351104126813
+OLS,cat__key_7,-1.0009849258186656
+OLS,cat__key_8,0.7484223842929966
+OLS,cat__key_9,-0.7232510014428661
+OLS,cat__mode_0,0.06471267643170903
+OLS,cat__mode_1,-0.06471267643176896
+OLS,cat__time_signature_0,10.522648949744772
+OLS,cat__time_signature_1,-2.103878102129969
+OLS,cat__time_signature_3,-3.5032825942052166
+OLS,cat__time_signature_4,-0.7122889351672734
+OLS,cat__time_signature_5,-4.203199318242391
+Ridge L2,num__duration_min,-0.18313551855573323
+Ridge L2,num__danceability,1.0589142902528286
+Ridge L2,num__energy,-0.6136566045448663
+Ridge L2,num__loudness,0.7037292373731783
+Ridge L2,num__speechiness,-1.6965446758394573
+Ridge L2,num__acousticness,0.07604445773435423
+Ridge L2,num__instrumentalness,-2.255996344950595
+Ridge L2,num__liveness,0.35128477318416407
+Ridge L2,num__valence,-2.242659904193515
+Ridge L2,num__tempo,0.7379061812125952
+Ridge L2,cat__explicit_False,-1.9681503617856075
+Ridge L2,cat__explicit_True,1.9681503617855873
+Ridge L2,cat__key_0,-0.6689100351837305
+Ridge L2,cat__key_1,-0.7094079759012624
+Ridge L2,cat__key_10,-0.300884413356668
+Ridge L2,cat__key_11,1.8291387264864947
+Ridge L2,cat__key_2,0.9946022201294346
+Ridge L2,cat__key_3,0.4927255827431008
+Ridge L2,cat__key_4,0.5059877391818353
+Ridge L2,cat__key_5,-0.7649331813181259
+Ridge L2,cat__key_6,-0.40278089025643793
+Ridge L2,cat__key_7,-0.9975310030261265
+Ridge L2,cat__key_8,0.7449954642432713
+Ridge L2,cat__key_9,-0.7230022337436633
+Ridge L2,cat__mode_0,0.06449793097015853
+Ridge L2,cat__mode_1,-0.06449793097016411
+Ridge L2,cat__time_signature_0,7.9973691895614705
+Ridge L2,cat__time_signature_1,-1.4465958027357468
+Ridge L2,cat__time_signature_3,-2.9074437059943867
+Ridge L2,cat__time_signature_4,-0.12464756953032291
+Ridge L2,cat__time_signature_5,-3.5186821112828657
+Lasso L1,num__duration_min,-0.10249119553795594
+Lasso L1,num__danceability,0.9377205941719938
+Lasso L1,num__energy,-0.15526208443016504
+Lasso L1,num__loudness,0.35273898974509027
+Lasso L1,num__speechiness,-1.483313926519336
+Lasso L1,num__acousticness,0.0
+Lasso L1,num__instrumentalness,-2.254848301061005
+Lasso L1,num__liveness,0.1593452881877263
+Lasso L1,num__valence,-2.055255934057946
+Lasso L1,num__tempo,0.49777918885646893
+Lasso L1,cat__explicit_False,-2.4740355267936227
+Lasso L1,cat__explicit_True,6.396637270919868e-15
+Lasso L1,cat__key_0,-0.0
+Lasso L1,cat__key_1,-0.0
+Lasso L1,cat__key_10,-0.0
+Lasso L1,cat__key_11,0.8189195910592727
+Lasso L1,cat__key_2,0.21438435972337652
+Lasso L1,cat__key_3,0.0
+Lasso L1,cat__key_4,0.0
+Lasso L1,cat__key_5,-0.0
+Lasso L1,cat__key_6,-0.0
+Lasso L1,cat__key_7,-0.044954380549064796
+Lasso L1,cat__key_8,0.0
+Lasso L1,cat__key_9,-0.0
+Lasso L1,cat__mode_0,0.0
+Lasso L1,cat__mode_1,-0.0
+Lasso L1,cat__time_signature_0,0.0
+Lasso L1,cat__time_signature_1,0.0
+Lasso L1,cat__time_signature_3,-0.0
+Lasso L1,cat__time_signature_4,1.5287397332800048
+Lasso L1,cat__time_signature_5,-0.0
+Elastic net,num__duration_min,-0.1347252195913053
+Elastic net,num__danceability,0.9067791488080741
+Elastic net,num__energy,-0.3662775246194023
+Elastic net,num__loudness,0.5732476031870928
+Elastic net,num__speechiness,-1.444264208913848
+Elastic net,num__acousticness,-0.0
+Elastic net,num__instrumentalness,-2.1110142767933584
+Elastic net,num__liveness,0.21889422677689774
+Elastic net,num__valence,-1.962117642618052
+Elastic net,num__tempo,0.5339768091473651
+Elastic net,cat__explicit_False,-1.170978449223514
+Elastic net,cat__explicit_True,1.1709923328726561
+Elastic net,cat__key_0,-0.04779693775254595
+Elastic net,cat__key_1,-0.024809862602956978
+Elastic net,cat__key_10,-0.0
+Elastic net,cat__key_11,0.887440822403835
+Elastic net,cat__key_2,0.46072153700246243
+Elastic net,cat__key_3,0.0
+Elastic net,cat__key_4,0.0343371358611316
+Elastic net,cat__key_5,-0.0
+Elastic net,cat__key_6,-0.0
+Elastic net,cat__key_7,-0.3269664381117143
+Elastic net,cat__key_8,0.08885119712510543
+Elastic net,cat__key_9,-0.06410216070490933
+Elastic net,cat__mode_0,0.0
+Elastic net,cat__mode_1,-0.0
+Elastic net,cat__time_signature_0,0.0
+Elastic net,cat__time_signature_1,-0.0
+Elastic net,cat__time_signature_3,-0.5872404582710514
+Elastic net,cat__time_signature_4,1.0633059688102826
+Elastic net,cat__time_signature_5,-0.0

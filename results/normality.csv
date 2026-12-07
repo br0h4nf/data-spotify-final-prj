@@ -1,0 +1,13 @@
+feature,test,n,statistic,p_value,critical_5pct,reject
+tempo,Shapiro–Wilk,5000,0.988978753499512,2.5010391349975314e-19,,True
+tempo,D’Agostino–Pearson,5000,30.313234828401995,2.615560034074233e-07,,True
+tempo,Anderson–Darling,5000,13.09758432505896,,0.752,True
+loudness,Shapiro–Wilk,5000,0.8419749809467822,3.199321987255891e-57,,True
+loudness,D’Agostino–Pearson,5000,2033.5751915009987,0.0,,True
+loudness,Anderson–Darling,5000,188.87509957880502,,0.752,True
+duration_min,Shapiro–Wilk,5000,0.6638997973072547,8.517169377212742e-72,,True
+duration_min,D’Agostino–Pearson,5000,7648.3395158552685,0.0,,True
+duration_min,Anderson–Darling,5000,213.87650383306755,,0.752,True
+danceability,Shapiro–Wilk,5000,0.9866727008443023,2.4635795099460667e-21,,True
+danceability,D’Agostino–Pearson,5000,130.22908745871908,5.261541093891122e-29,,True
+danceability,Anderson–Darling,5000,14.443719839147889,,0.752,True

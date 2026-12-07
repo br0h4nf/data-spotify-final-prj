@@ -1,0 +1,60 @@
+CS/STAT 3654 — REQUIREMENT TO EVIDENCE MAP [BE/FE]
+
+1. Pandas cleaning [BE]: analysis.py clean(); cleaning.json, cleaned/head/summary.
+2. Bias/randomization [BE]: seeded group split, GroupKFold, artist overlap audit,
+   sample_comparison, report Bias section. Dataset balance and ambiguity discussed.
+3. Static EDA [FE]: figures.py and 25 figures with catalog observations.
+4. Interactive [FE]: app.py, eight dbc tabs, 40 controlled views, range sliders,
+   downloadable results, browser tests and genuine screenshots of every tab.
+5. Covariance/correlation/distance [BE]: square matrices and three distance metrics.
+6. Time/ACF [BE]: justified N/A; no temporal variable. Dashboard/report explanation.
+7. Hypotheses [BE]: Welch t, ANOVA F, variance F; H0/H1, effect/CI, p, conclusions.
+8. Regression [BE]: OLS, Ridge L2, Lasso L1, elastic net; coefficients, VIF,
+   group CV RMSE, test RMSE/MAE/R2 and fit/residual figure.
+9. Evaluation [BE]: grouped three-fold CV, baseline, accuracy/precision/recall/F1,
+   one-vs-rest macro AUC, micro and per-genre ROC, complete confusion matrices.
+10. Classification [BE]: KNN, decision tree, Gaussian NB, shrinkage LDA.
+11. Clustering [BE]: K-means and GMM/EM; k=2–10, inertia, silhouette, BIC,
+    convergence, profiles, genre composition and PCA scatter.
+12. PCA/SVD/anomalies [BE]: scree/cumulative/singular values/condition number,
+    loadings, PCA/LDA projections, reduction comparison, IQR sensitivity removal.
+
+MANDATORY STATIC PLOT CHECKLIST [FE]
+Line: 15_pca and 24_cv. Sorted count/bar with values: 03_count.
+Grouped and stacked: 04_grouped_stacked. Pie: 05_pie.
+Histogram with KDE: 02_histogram. Distribution/density: 01_distribution_story.
+Pair: 06_pair. Correlation heatmap/color bar: 07_correlation. QQ: 08_qq.
+Box and violin: 09_box_violin. Area: 10_area. Joint scatter: 11_joint_scatter.
+Joint KDE: 12_joint_kde. 3D: 13_3d. Contour: 14_contour.
+PCA scree/variance: 15_pca. Cluster diagnostics/scatter: 16/17.
+Classification metrics: 18. ROC: 19. Confusion: 20. Regression fit: 21.
+VIF: 22. Outliers: 23. CV: 24. PCA/LDA: 25.
+At least four subplots with hue: 01_distribution_story (2x2, two genres).
+Each file has an observation in catalog.json and the report; tables use tabulate.
+
+BOOTSTRAP/DASH COMPONENT CHECKLIST [FE]
+Container, Row/Col, Card/CardHeader/CardBody, Tabs/Tab, Select, RadioItems,
+Checklist, DropdownMenu, Button, Tooltip, Badge, Spinner, Navbar; dcc Graph,
+Slider/RangeSlider, Download; html H1–H6, Div, Img. No DAQ bonus claimed.
+
+REPORT [BE/FE]
+Two individual review copies (PDF + editable Word), cover and roles, table of
+contents, figure/table indexes, abstract/introduction/dataset, all objectives,
+results and observations, dashboard screenshots, conclusion/contribution,
+all Python source appendix, references. Confirm individual contributions.
+Verified public dashboard: https://spotify-analytics-hxj3srf7nq-uc.a.run.app
+Final report covers include this URL.
+
+DEPLOYMENT [FE]
+Dockerfile + Gunicorn + PORT support, deploy.ps1 for specified GCP project.
+Public URL and actual cloud verification are NOT inferred from local checks.
+GCP deployment and public /health response verified successfully.
+
+PRESENTATION [FE/BE]
+15 slides, embedded speaker notes, 15–20 minute demo outline. Live demonstration
+or Canvas recording remains the students' presentation/submission responsibility.
+
+COURSE-SPECIFIC REVIEW
+Required PyCharm run must be performed/confirmed by the students; terminal
+verification has been completed here. Confirm whether "API format" means APA.
+Students must personalize/verify their individual reports before submission.

@@ -1,0 +1,9 @@
+Table 19. Outlier removal sensitivity [BE]
++-----------------------+-----------------+------------+------------+
+| variant               | training_rows   | accuracy   | f1_macro   |
++=======================+=================+============+============+
+| All training records  | 20261           | 0.14       | 0.14       |
++-----------------------+-----------------+------------+------------+
+| IQR-filtered training | 18100           | 0.13       | 0.12       |
++-----------------------+-----------------+------------+------------+
+Observation: Removing flagged training records lowers accuracy from 14.37% to 13.26% on the identical unfiltered test set. Plausible extremes therefore remain in the main analysis; exact duplicates were the confirmed removable record problem.

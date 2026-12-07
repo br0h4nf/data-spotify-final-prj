@@ -1,0 +1,11 @@
+Table 18. Training-derived IQR fences [BE]
++--------------+---------+---------+
+| feature      | lower   | upper   |
++==============+=========+=========+
+| duration_min | 0.75    | 6.53    |
++--------------+---------+---------+
+| tempo        | 39.23   | 200.55  |
++--------------+---------+---------+
+| loudness     | -17.37  | 2.36    |
++--------------+---------+---------+
+Observation: Fences are Q1−1.5×IQR and Q3+1.5×IQR for duration, tempo, and loudness. A flag is not proof of an erroneous track.

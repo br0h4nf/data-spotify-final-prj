@@ -1,0 +1,3 @@
+variant,training_rows,accuracy,f1_macro
+All training records,20261,0.14369462687882928,0.1388171221106493
+IQR-filtered training,18100,0.13263102217128753,0.1237523004300438

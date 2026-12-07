@@ -1,0 +1,11 @@
+.packages
+.tools
+.git
+__pycache__
+deliverables
+dataset.csv
+*.pdf
+*.zip
+needs.txt
+results/predictions.csv
+results/cleaned_head.csv

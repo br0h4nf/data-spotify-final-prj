@@ -1,0 +1,207 @@
+{
+  "integrity": "passed",
+  "empty_filters": "passed",
+  "http": "passed",
+  "views": [
+    {
+      "tab": "explore",
+      "view": "Distribution",
+      "rows": 4
+    },
+    {
+      "tab": "explore",
+      "view": "Genre comparison",
+      "rows": 4
+    },
+    {
+      "tab": "explore",
+      "view": "Audio scatter",
+      "rows": 1000
+    },
+    {
+      "tab": "explore",
+      "view": "Category counts",
+      "rows": 4
+    },
+    {
+      "tab": "explore",
+      "view": "Explicit by genre",
+      "rows": 7
+    },
+    {
+      "tab": "explore",
+      "view": "Three-dimensional audio",
+      "rows": 1000
+    },
+    {
+      "tab": "data",
+      "view": "Cleaning audit",
+      "rows": 4
+    },
+    {
+      "tab": "data",
+      "view": "Cleaned records",
+      "rows": 3932
+    },
+    {
+      "tab": "data",
+      "view": "Descriptive statistics",
+      "rows": 12
+    },
+    {
+      "tab": "data",
+      "view": "Split and bias",
+      "rows": 3
+    },
+    {
+      "tab": "data",
+      "view": "Sample comparison",
+      "rows": 10
+    },
+    {
+      "tab": "statistics",
+      "view": "Correlation",
+      "rows": 12
+    },
+    {
+      "tab": "statistics",
+      "view": "Covariance",
+      "rows": 12
+    },
+    {
+      "tab": "statistics",
+      "view": "Distances",
+      "rows": 1305
+    },
+    {
+      "tab": "statistics",
+      "view": "Temporal applicability",
+      "rows": 1
+    },
+    {
+      "tab": "inference",
+      "view": "Hypothesis tests",
+      "rows": 3
+    },
+    {
+      "tab": "inference",
+      "view": "Group means",
+      "rows": 3
+    },
+    {
+      "tab": "inference",
+      "view": "Normality tests",
+      "rows": 12
+    },
+    {
+      "tab": "inference",
+      "view": "Q\u2013Q plot",
+      "rows": 3921
+    },
+    {
+      "tab": "regression",
+      "view": "Regression scores",
+      "rows": 4
+    },
+    {
+      "tab": "regression",
+      "view": "Coefficients",
+      "rows": 4
+    },
+    {
+      "tab": "regression",
+      "view": "Prediction fit",
+      "rows": 1000
+    },
+    {
+      "tab": "regression",
+      "view": "VIF",
+      "rows": 10
+    },
+    {
+      "tab": "classification",
+      "view": "Model scores",
+      "rows": 5
+    },
+    {
+      "tab": "classification",
+      "view": "Cross-validation",
+      "rows": 3
+    },
+    {
+      "tab": "classification",
+      "view": "ROC curve",
+      "rows": 61
+    },
+    {
+      "tab": "classification",
+      "view": "Confusion matrix",
+      "rows": 4
+    },
+    {
+      "tab": "classification",
+      "view": "Feature importance",
+      "rows": 31
+    },
+    {
+      "tab": "structure",
+      "view": "PCA variance",
+      "rows": 10
+    },
+    {
+      "tab": "structure",
+      "view": "Singular values",
+      "rows": 10
+    },
+    {
+      "tab": "structure",
+      "view": "PCA loadings",
+      "rows": 10
+    },
+    {
+      "tab": "structure",
+      "view": "PCA projection",
+      "rows": 818
+    },
+    {
+      "tab": "structure",
+      "view": "LDA projection",
+      "rows": 818
+    },
+    {
+      "tab": "structure",
+      "view": "Reduction comparison",
+      "rows": 3
+    },
+    {
+      "tab": "structure",
+      "view": "Outlier flags",
+      "rows": 3932
+    },
+    {
+      "tab": "structure",
+      "view": "Outlier sensitivity",
+      "rows": 2
+    },
+    {
+      "tab": "clusters",
+      "view": "Cluster selection",
+      "rows": 9
+    },
+    {
+      "tab": "clusters",
+      "view": "Cluster projection",
+      "rows": 140
+    },
+    {
+      "tab": "clusters",
+      "view": "Cluster profiles",
+      "rows": 2
+    },
+    {
+      "tab": "clusters",
+      "view": "Genre composition",
+      "rows": 2
+    }
+  ]
+}

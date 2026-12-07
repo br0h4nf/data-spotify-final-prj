@@ -1,0 +1,11 @@
+Table 9. Distance summaries [BE]
++-----------+---------+--------+-------+-------+
+| metric    | count   | mean   | min   | max   |
++===========+=========+========+=======+=======+
+| cityblock | 435     | 10.81  | 2.39  | 24.07 |
++-----------+---------+--------+-------+-------+
+| cosine    | 435     | 0.98   | 0.07  | 1.78  |
++-----------+---------+--------+-------+-------+
+| euclidean | 435     | 4.52   | 1.02  | 10.14 |
++-----------+---------+--------+-------+-------+
+Observation: Euclidean uses straight-line distance, cityblock sums absolute differences, and cosine compares direction. These are computed among 30 seeded unique tracks after standardizing audio features; different metric scales are not interchangeable.

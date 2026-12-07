@@ -1,0 +1,11 @@
+Table 11. Energy groups for hypothesis tests [BE]
++-----------+------+--------+-------+
+| genre     | n    | mean   | std   |
++===========+======+========+=======+
+| classical | 933  | 0.20   | 0.18  |
++-----------+------+--------+-------+
+| rock      | 1000 | 0.68   | 0.19  |
++-----------+------+--------+-------+
+| techno    | 1000 | 0.75   | 0.17  |
++-----------+------+--------+-------+
+Observation: The group means provide direction and scale that p-values alone cannot supply.

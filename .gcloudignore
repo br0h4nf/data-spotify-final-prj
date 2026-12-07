@@ -1,0 +1,9 @@
+.packages/
+.tools/
+.git/
+__pycache__/
+deliverables/
+dataset.csv
+*.pdf
+*.zip
+needs.txt

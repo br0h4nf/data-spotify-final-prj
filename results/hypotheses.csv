@@ -1,0 +1,4 @@
+test,hypothesis,statistic,p_value,n1,n2,effect,ci_low,ci_high,conclusion
+Welch t-test,Equal mean energy: classical vs techno,-67.93867619910907,0.0,933.0,1000.0,-0.5512203140407288,-0.567132573069786,-0.5353080550116716,Reject H0 at alpha=0.05
+One-way ANOVA F-test,"Equal mean energy: classical, rock, techno",2585.8040072257445,0.0,,,,,,Reject H0 at alpha=0.05
+Variance-ratio F-test,Equal energy variance: classical vs techno,1.0854596348265975,0.20262774125612318,,,,,,Do not reject H0 at alpha=0.05

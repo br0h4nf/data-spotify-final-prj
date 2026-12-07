@@ -1,0 +1,27 @@
+Table 1. Feature inventory [BE]
++----------------------------------------+--------------------+-------------------------------+
+| fields                                 | type               | use                           |
++========================================+====================+===============================+
+| track_id                               | Identifier/group   | Never a predictor             |
++----------------------------------------+--------------------+-------------------------------+
+| artists / album_name / track_name      | Text               | Display; artist count derived |
++----------------------------------------+--------------------+-------------------------------+
+| track_genre                            | Categorical target | 114-class classification      |
++----------------------------------------+--------------------+-------------------------------+
+| popularity                             | Numeric 0–100      | Separate regression target    |
++----------------------------------------+--------------------+-------------------------------+
+| duration_ms → duration_min             | Numeric            | Audio predictor; minutes      |
++----------------------------------------+--------------------+-------------------------------+
+| danceability / energy / speechiness    | Numeric 0–1        | Audio predictors              |
++----------------------------------------+--------------------+-------------------------------+
+| acousticness / instrumentalness        | Numeric 0–1        | Audio predictors              |
++----------------------------------------+--------------------+-------------------------------+
+| liveness / valence                     | Numeric 0–1        | Audio predictors              |
++----------------------------------------+--------------------+-------------------------------+
+| loudness / tempo                       | Numeric            | dB and BPM predictors         |
++----------------------------------------+--------------------+-------------------------------+
+| explicit / key / mode / time_signature | Categorical        | One-hot predictors            |
++----------------------------------------+--------------------+-------------------------------+
+| artist_count                           | Engineered numeric | Descriptive only              |
++----------------------------------------+--------------------+-------------------------------+
+Observation: Musical codes are categorical; their numerical representations do not justify treating them as continuous measurements.

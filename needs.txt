@@ -1,0 +1,137 @@
+CS/STAT 3654  Term Project
+Introduction to Data Analytics & Visualization  Fall 2026  Instructor: Dr. Reza Jafari
+Group project (2 students)  Deployed interactive dashboard  Individual report due: Wed, December
+9, 2026  Group presentation: Tue, December 8 (in class)
+Objective. The term project is the culminating project of the course: a team of two applies all of
+the data-analytics and visualization techniques covered this semester to one real-world dataset, builds
+a deployed, interactive web dashboard, and writes it up. The project has two phases: Phase 1
+ Front end (visualization): static plots, the interactive dashboard, and deployment; and Phase 2
+ Back end (data analytics): cleaning, statistics, modeling, classication, and clustering. Together
+they must cover every course learning objective listed below.
+Team roles
+Each partner owns one side of the application and integrates into a single deployed dashboard. Tag
+every report section and code block [FE] (front-end) or [BE] (back-end).
+[FE] Front-end (Phase 1)  visualization, dashboard & deployment. Responsible for
+all plotting: every static gure in the report (EDA and the static renderings of the back-end's
+analytics results  e.g. correlation heatmap, PCA scree, ROC curves, confusion matrices, cluster
+scatter, regression ts, ACF/correlogram if applicable), and the entire interactive dashboard
+(Plotly + Dash + dash-bootstrap-components): layout, tabs, all input controls, callbacks, and
+real-time interactivity. Also responsible for Dockerizing the app and deploying it to GCP,
+with the working public URL.
+[BE] Back-end (Phase 2)  data analytics, modeling, classication & clustering. Re-
+sponsible for all computation that the front-end visualizes: data wrangling & cleaning (pandas);
+bias & randomization; statistics & similarity (covariance, correlation, distance); time-series au-
+tocorrelation (ACF/correlogram, if applicable); hypothesis testing (t-test, F-test); regression &
+regularization (L1/L2/elastic net, VIF); model evaluation (CV, ROC); classication (KNN, de-
+cision trees, Naïve Bayes, LDA); clustering (k-means, GMM/EM); and dimensionality reduction
+& anomaly detection (PCA/SVD). Delivers tidy result tables/arrays that the front-end plots.
+Grading note: the team builds one dashboard together, but each student submits an individual
+report covering both sides (see below). The presentation is a group activity. Include a short
+contribution statement.
+Course learning objectives  all must be covered
+Your project must demonstrate each topic below (tag shows the owner; the front-end visualizes every
+result):
+1. Data wrangling & cleaning with pandas (missing values, types, tidy data). [BE]
+2. Sources of bias & randomization  sampling, shuing, train/test split. [BE]
+3. Exploratory data analysis & visualization (matplotlib / seaborn)  Phase 1 static plots.
+[FE]
+4. Interactive visualization & dashboards (Plotly, Dash)  Phase 1 dashboard. [FE]
+1
+5. Statistics & similarity  covariance, correlation, distance metrics. [BE]
+6. Time series & temporal data  autocorrelation (ACF) & correlogram (if applicable to your
+dataset). [BE]
+7. Hypothesis testing  t-test & F-test, with stated hypotheses and conclusions. [BE]
+8. Regression & regularization  L1/L2/elastic net; check multicollinearity with VIF. [BE]
+9. Model evaluation, validation & prediction  cross-validation and ROC/AUC. [BE]
+10. Classication  KNN, decision trees, Naïve Bayes, and LDA (compare them). [BE]
+11. Clustering  k-means, GMM, and the EM algorithm. [BE]
+12. Dimensionality reduction & anomaly detection  PCA/SVD (explained variance, singular
+values, condition number) and outlier detection/removal. [BE]
+Graph & gure formatting (all phases)
+Every graph must include a title, x-label, y-label, legend (if applicable), and grid. Display
+all oating-point numbers with 2-digit precision. Choose appropriate fonts, colors, sizes, line
+widths, and theme; keep information not blocked. All graphs are generated in Python.
+Phase 1  Front end: visualization [FE] [50 pts]
+Phase 1 is owned by the front-end member and has three parts.
+1A. Static graphs & tables [20 pts]
+Produce all static gures: the EDA plots and static renderings of the Phase 2 analytics results. Cover
+categorical features (for a bar plot, sort it and show the numbers) and numerical features.
+Include at least: line plot  bar plot (grouped & stacked)  count plot  pie chart  histogram with
+KDE  distribution/density plot  pair plot  correlation heatmap with color-bar  QQ-plot  box
+plot  violin plot  area plot  joint plot (KDE & scatter)  3D & contour plot; plus result gures:
+ACF/correlogram (if applicable), regression t, ROC curve, confusion matrix, PCA scree/variance,
+and a cluster scatter.
+ Each plot/table needs a written observation  no observation = zero for that item.
+ Include subplots (at least 4) that tell a story; use a legend (hue) for comparison. Present summary
+tables with PrettyTable/tabulate.
+1B. Interactive dashboard (Dash + Bootstrap) [25 pts]
+Rebuild the exploration and the Phase 2 analytics as an interactive web dashboard (Dash + dash-
+bootstrap-components). All oat numbers shown to 2-digit precision. Reference: dash-bootstrap-components.op
+2
+Everything must be interactive (mandatory)
+When a user changes any input, the corresponding plot/result must update in real time, with-
+out re-running or re-compiling the code (Dash callbacks). Using Bootstrap input com-
+ponents is mandatory  every view is controlled through dbc/dcc inputs (dropdowns, ra-
+dio items, checklists, sliders / range-sliders, buttons, . . . ). A plot that cannot be changed
+from the UI does not count. At least one control must let the user slice the dataset with a
+dcc.Slider/RangeSlider, and dependent plots must update.
+Design is up to you. The layout, visual design, and how you organize items into tabs are
+your team's design decisions  be creative. The dashboard must present every Phase 2 analysis
+interactively (each item in the Phase 2 list below) plus user-selectable feature plots for numerical
+and categorical features. Use dbc.Tabs/dbc.Tab to organize the content.
+Minimum Bootstrap / Dash components: dbc.Container; dbc.Row/Col; dbc.Card/CardHeader/CardBody;
+dbc.Tabs/Tab; dbc.Select, dbc.RadioItems, dbc.Checklist, dbc.DropdownMenu; dbc.Button; dbc.Tooltip;
+dbc.Badge (2-digit value); dbc.Spinner; dbc.NavBar; dcc.Graph; dcc.Slider/RangeSlider; dcc.Download;
+html.H1H6/Div/Img. Bonus: Dash DAQ (daq.Knob, daq.Gauge, daq.LEDDisplay).
+1C. Deployment (GCP) [5 pts]
+Dockerize the app and deploy it to the Google Cloud Platform for production. Put the working
+public URL at the top of the rst page of the report. (Other cloud platforms need pre-approval.)
+Required software: Python only; required IDE: PyCharm.
+Phase 2  Back end: data analytics [BE] [50 pts]
+Phase 2 is owned by the back-end member, who performs all computation and delivers tidy result
+tables/arrays to the front-end for plotting. Each analysis must state what was done, the result (2-digit
+precision), and a written observation.
+1. Data cleaning  missing values/NaNs (state the method), data types; show the cleaned head
+and statistics.
+2. Bias & randomization  discuss possible sources of bias; shue and make a random train/test
+split.
+3. Statistics & similarity  covariance, Pearson correlation matrix, and distance metrics.
+4. Time series / ACF  ACF & correlogram for a suitable series (if applicable).
+5. Hypothesis testing  t-test and F-test with stated hypotheses, statistic, p-value, and conclu-
+sion.
+6. Regression & regularization  L1/L2/elastic net; coecients; multicollinearity via VIF.
+7. Dimensionality reduction & anomaly detection  PCA/SVD (explained variance, singular
+values, condition number) and outlier detection/removal.
+8. Classication  KNN, decision tree, Naïve Bayes, and LDA; compare them.
+9. Model evaluation  cross-validation scores, ROC/AUC, and confusion matrices.
+10. Clustering  k-means and GMM (EM); choose k and report a quality metric.
+3
+Dataset criteria
+Use the dataset your team claimed in the project proposal: at least 50,000 observations, with both
+numeric and categorical features and a class/label column (for classication and LDA). In the
+report, describe the dataset, name the dependent vs independent variables, and explain its industry
+relevance.
+Required report sections (individual report)
+The report is individual. Each student submits their own PDF (LaTeX or Word) covering both
+the front-end and back-end. Include: cover page (your name + partner, roles, instructor, date, course);
+table of contents; table of gures/tables; abstract; introduction; dataset description; and one sec-
+tion per learning objective with its results and observations: data cleaning [BE]; bias & random-
+ization [BE]; statistics & similarity [BE]; time series/ACF (if applicable) [BE]; hypothesis testing
+[BE]; regression & regularization (VIF) [BE]; PCA/SVD & anomaly detection [BE]; model evalua-
+tion (CV/ROC) [BE]; classication [BE]; clustering [BE]; the visualizations (Phase 1, all with
+observations) [FE]; the dashboard (a screenshot of each tab) [FE]; conclusion; appendix (all Python
+code); and references (API format). A plot/table without an observation earns zero.
+Presentation & demo
+The presentation/demo weighs 20% of the term-project grade and is a group presentation 
+partners may split the time. Presentations are in class on Tuesday, December 8, 2026 ( 1520
+min; prepare slides and demo the live dashboard). Groups are selected at random to present
+in class; if your group is not selected, record your presentation (slides + live demo) and upload it
+through Canvas by the deadline. Every group prepares a full presentation.
+Submission & policies
+ Each student submits their own individual report (PDF) via Canvas (covering both sides).
+The team's Python .py le(s) and a readme.txt (how to run) must also be submitted, with the
+dataset (or a link) for reproducibility.
+ Individual report (PDF) + code due: Wednesday, December 9, 2026, 11:59 PM via
+Canvas.
+ Run your code before submitting: a program that errors loses 50% of the term-project points.
+All results must be reproducible for full credit.

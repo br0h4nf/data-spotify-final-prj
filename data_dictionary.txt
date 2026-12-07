@@ -1,0 +1,75 @@
+[BE/FE] ANALYTICS HANDOFF CONTRACT
+
+Units: duration_min in minutes; tempo in BPM; loudness in dB; popularity in
+0–100 snapshot points; normalized audio scores in 0–1. Proportions and model
+scores in 0–1 unless a column is explicitly named percentage (0–100).
+
+cleaned.csv: one cleaned labeled record per row; original substantive fields,
+duration_min, artist_count, readable key_label/mode_label, popularity_tier, row_id.
+row_id is an integer identity for this seeded pipeline run, not a source ID.
+track_id can repeat across labels. track_genre is the 114-class target.
+No learned numeric imputation is baked into this descriptive dataset.
+
+cleaning.json: source shape, SHA256, missingness/types, drop/range/zero counts,
+cleaned counts, number of unique and multi-genre track IDs.
+summary.csv: feature, count, mean, std, min, quartiles, max.
+counts_*.csv: category, count, percentage. genre_profiles.csv: means by genre.
+correlation/covariance.csv: first column is feature identity, remaining columns
+are the square matrix. Raw descriptive rows may repeat a song across labels.
+distances.csv: track_a, track_b, metric, distance for 30 unique tracks.
+
+split.csv: row_id, track_id, partition (development/test), used_for_training.
+used_for_training is true only for sampled development IDs. No test IDs match.
+split_summary.json: population sizes, seed interpretation, fold count and overlap.
+hypotheses.csv: test, hypothesis, statistic, p_value, optional sample sizes,
+effect (mean energy difference), confidence bounds, conclusion at alpha 0.05.
+hypothesis_groups.csv: unique-track n, mean and sample SD for each energy group.
+normality.csv: feature, test, n, statistic, p_value (NaN for AD), critical_5pct
+(AD only), reject. Some p-values underflow to zero; display them as <0.01.
+
+classification_metrics.csv: model; held-out accuracy, macro precision/recall/F1,
+macro one-vs-rest AUC; mean/SD development CV accuracy.
+cv.csv: model, fold, accuracy, f1_macro. Three grouped folds.
+predictions.csv: row_id, model, actual, predicted. Only held-out records.
+per_genre_*.csv: classification_report outputs including macro/weighted rows.
+confusion_*.csv: first column true genre, column names predicted genre;
+integer counts covering the entire test population for that model.
+roc.csv: model, genre (or micro), fpr, tpr. Up to 250 sampled vertices per curve;
+AUC calculations use the original probabilities, not these thinned vertices.
+feature_importance.csv: one-hot/continuous transformed feature, tree importance.
+
+regression_metrics.csv: model, held-out RMSE/MAE/R2, grouped CV RMSE.
+coefficients.csv: model, transformed feature, coefficient in popularity units.
+Numeric features are standardized; categories are full one-hot encodings.
+regression_predictions.csv: row_id, model, actual popularity, predicted popularity.
+vif.csv: feature, variance inflation factor on training continuous audio only.
+
+pca_variance.csv: component (1-based), explained_variance proportion,
+cumulative_variance proportion, singular_value. Unique-track exploratory PCA.
+pca_loadings.csv: rows are audio features, columns are PC loading vectors.
+pca_summary.json: condition number, components reaching 90%, population note.
+supervised_projections.csv: held-out row_id, track_id, genre, PC1/2 and LD1/2
+from transforms fitted on supervised training data only.
+reduction_comparison.csv: feature variant, dimensions, held-out accuracy/F1.
+outlier_fences.csv: feature, lower, upper (training IQR fences in original units).
+outlier_flags.csv: row_id, track_id, flagged if any of three features is outside.
+outlier_sensitivity.csv: variant, training_rows, fixed-test accuracy/macro F1.
+
+cluster_quality.csv: method, k, sampled silhouette, inertia (K-means only),
+BIC (GMM only), convergence. K=2–10. GMM diagonal covariance, EM fitting.
+clustering_summary.json: selected k, criteria, population/sample counts, ARI/NMI
+against representative first labels (limited by multilabel ground truth).
+embedding.csv: one row per unique ID; track_id, PC1/2, kmeans/gmm assignments.
+cluster_profiles_*.csv: cluster, mean original-unit audio features.
+cluster_genres_*.csv: cluster-indexed weighted genre proportions. Each song has
+total weight one spread equally over its distinct genre labels.
+plot_sample.csv: fixed 4,000 unique tracks, original fields plus PCs and clusters.
+sample_comparison.csv: feature, full/sample means, absolute_difference.
+
+verification.json: leakage/integrity, empty-filter and HTTP checks, all 40 views.
+browser_verification.json: real browser interactions and screenshot evidence.
+environment.json: computation versions and random seed.
+deployment.json: written only after public health verification; URL/project/region.
+
+deliverables/figures/catalog.json [FE]: filename, title, written observation, owner.
+All output CSVs preserve precision. Display layers format floats to two decimals.
